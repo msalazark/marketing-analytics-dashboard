@@ -1,4 +1,4 @@
-# 📊 Marketing Analytics Dashboard — Campañas Digitales Perú
+# 📊 Marketing Analytics Dashboard — Campañas Digitales Perú (Real Time Simulator)
 
 [![Python](https://img.shields.io/badge/Python-3.10+-blue)](https://python.org)
 [![Streamlit](https://img.shields.io/badge/Streamlit-1.x-red)](https://streamlit.io)
